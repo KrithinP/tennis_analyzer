@@ -1,0 +1,52 @@
+# --- Python ---
+venv/
+.venv/
+env/
+ENV/
+yolo_env/
+**/site-packages/
+__pycache__/
+*.py[cod]
+*.egg-info/
+pyvenv.cfg
+# --- Node / Expo ---
+node_modules/
+.expo/
+dist/
+# --- ROS 2 build ---
+build/
+install/
+log/
+# --- ML weights ---
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+# --- Large media / logs ---
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.bag
+*.db3
+*.tlog
+*.tlog.raw
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+# --- KiCad locks/backups ---
+*.lck
+~*
+*-backups/
+# --- Vendored upstream ---
+PX4-Autopilot/
+px4_msgs/
+# --- OS ---
+.DS_Store
+Thumbs.db
